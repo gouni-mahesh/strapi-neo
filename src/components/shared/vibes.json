@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_vibes",
+  "info": {
+    "displayName": "vibes"
+  },
+  "options": {},
+  "attributes": {
+    "vibeImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "vibeName": {
+      "type": "string"
+    },
+    "vibeTitle": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

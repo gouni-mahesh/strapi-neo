@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_key_pairs",
+  "info": {
+    "displayName": "keyPair"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,135 @@
+{
+  "kind": "singleType",
+  "collectionName": "globals",
+  "info": {
+    "singularName": "global",
+    "pluralName": "globals",
+    "displayName": "global"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "banner": {
+      "type": "component",
+      "component": "layout.banner",
+      "repeatable": false
+    },
+    "header": {
+      "type": "component",
+      "component": "layout.header",
+      "repeatable": false
+    },
+    "footer": {
+      "type": "component",
+      "component": "layout.footer",
+      "repeatable": false
+    },
+    "hotel": {
+      "type": "component",
+      "component": "layout.hotel",
+      "repeatable": true
+    },
+    "home": {
+      "type": "component",
+      "component": "layout.home",
+      "repeatable": false
+    },
+    "aboutUsVaraahi": {
+      "type": "component",
+      "component": "shared.aboutus-vaarahi",
+      "repeatable": true
+    },
+    "service": {
+      "type": "component",
+      "component": "layout.service",
+      "repeatable": true
+    },
+    "ourTestimonal": {
+      "type": "component",
+      "component": "shared.testimonials",
+      "repeatable": true
+    },
+    "part": {
+      "type": "component",
+      "component": "shared.partner",
+      "repeatable": true
+    },
+    "ourTeam": {
+      "type": "component",
+      "component": "shared.testimonials",
+      "repeatable": true
+    },
+    "serviceInfo": {
+      "type": "component",
+      "component": "shared.services-info",
+      "repeatable": true
+    },
+    "footerV": {
+      "type": "component",
+      "component": "layout.footer-varaahi",
+      "repeatable": false
+    },
+    "Foot": {
+      "type": "component",
+      "component": "layout.foot",
+      "repeatable": true
+    },
+    "ContactUs": {
+      "type": "component",
+      "component": "layout.contact-us",
+      "repeatable": false
+    },
+    "propertyService": {
+      "type": "component",
+      "component": "shared.services-info",
+      "repeatable": true
+    },
+    "propertyDOc": {
+      "type": "component",
+      "component": "shared.services-info",
+      "repeatable": false
+    },
+    "legal": {
+      "type": "component",
+      "component": "shared.services-info",
+      "repeatable": false
+    },
+    "marketing": {
+      "type": "component",
+      "component": "shared.services-info",
+      "repeatable": true
+    },
+    "blog": {
+      "type": "component",
+      "component": "layout.blog",
+      "repeatable": true
+    },
+    "blogInfo": {
+      "type": "component",
+      "component": "layout.blog-info",
+      "repeatable": true
+    },
+    "propertyDocService": {
+      "type": "component",
+      "component": "shared.services-info",
+      "repeatable": false
+    },
+    "BlogTemplate": {
+      "type": "enumeration",
+      "enum": [
+        "modern",
+        "magazine",
+        "hero",
+        "glass"
+      ]
+    }
+  }
+}

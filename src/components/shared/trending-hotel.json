@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_trending_hotels",
+  "info": {
+    "displayName": "trendingHotel"
+  },
+  "options": {},
+  "attributes": {
+    "hotelName": {
+      "type": "string"
+    },
+    "HotelImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "HotelRating": {
+      "type": "integer"
+    },
+    "HotelId": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

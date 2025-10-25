@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_layout_homes",
+  "info": {
+    "displayName": "Home"
+  },
+  "options": {},
+  "attributes": {
+    "vibe": {
+      "type": "component",
+      "component": "shared.vibes",
+      "repeatable": true
+    },
+    "trendingHotel": {
+      "type": "component",
+      "component": "shared.trending-hotel",
+      "repeatable": true
+    },
+    "chooseYourDest": {
+      "type": "component",
+      "component": "layout.hotel",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

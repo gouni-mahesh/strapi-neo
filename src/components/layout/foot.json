@@ -1,0 +1,59 @@
+{
+  "collectionName": "components_layout_feet",
+  "info": {
+    "displayName": "Foot"
+  },
+  "options": {},
+  "attributes": {
+    "footIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "AddressCompany": {
+      "type": "text"
+    },
+    "SocialMedia": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "servicesInfo": {
+      "type": "component",
+      "component": "shared.list-of-info",
+      "repeatable": true
+    },
+    "CompanyInfo": {
+      "type": "component",
+      "component": "shared.list-of-info",
+      "repeatable": true
+    },
+    "phone": {
+      "type": "biginteger"
+    },
+    "alternativeMobile": {
+      "type": "biginteger"
+    },
+    "CompanyEmail": {
+      "type": "email"
+    },
+    "DownloadFrom": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_layout_blogs",
+  "info": {
+    "displayName": "blog"
+  },
+  "options": {},
+  "attributes": {
+    "blogImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "blogText": {
+      "type": "text"
+    },
+    "blogInfo": {
+      "type": "text"
+    },
+    "userBlog": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "blogerName": {
+      "type": "string"
+    },
+    "publishedDate": {
+      "type": "date"
+    },
+    "noOfMintRead": {
+      "type": "integer"
+    },
+    "blogId": {
+      "type": "integer",
+      "unique": true
+    },
+    "blogContent": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

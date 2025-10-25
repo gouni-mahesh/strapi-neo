@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_list_of_infos",
+  "info": {
+    "displayName": "listOfInfo"
+  },
+  "options": {},
+  "attributes": {
+    "infoName": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

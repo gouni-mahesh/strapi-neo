@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_layout_services",
+  "info": {
+    "displayName": "service"
+  },
+  "options": {},
+  "attributes": {
+    "serviceImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "serviceName": {
+      "type": "text"
+    },
+    "serviceDescription": {
+      "type": "json"
+    },
+    "buttonName": {
+      "type": "text"
+    },
+    "buttonIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

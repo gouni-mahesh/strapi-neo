@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_shared_services_infos",
+  "info": {
+    "displayName": "servicesInfo"
+  },
+  "options": {},
+  "attributes": {
+    "serviceName": {
+      "type": "text"
+    },
+    "serviceInfo": {
+      "type": "text"
+    },
+    "description": {
+      "type": "json"
+    },
+    "serviceImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "logo": {
+      "type": "component",
+      "component": "shared.key-pair",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

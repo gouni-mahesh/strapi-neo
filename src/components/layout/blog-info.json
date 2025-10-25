@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_layout_blog_infos",
+  "info": {
+    "displayName": "blogInfo"
+  },
+  "options": {},
+  "attributes": {
+    "blogContent": {
+      "type": "blocks"
+    },
+    "blogInfoId": {
+      "type": "integer",
+      "unique": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_layout_hotels",
+  "info": {
+    "displayName": "hotel"
+  },
+  "options": {},
+  "attributes": {
+    "hotelName": {
+      "type": "string"
+    },
+    "hotelId": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

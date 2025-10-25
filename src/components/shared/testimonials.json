@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_testimonials",
+  "info": {
+    "displayName": "testimonials"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "name": {
+      "type": "text"
+    },
+    "designation": {
+      "type": "text"
+    },
+    "description": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

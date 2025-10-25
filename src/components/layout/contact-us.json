@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_layout_contactuses",
+  "info": {
+    "displayName": "ContactUs"
+  },
+  "options": {},
+  "attributes": {
+    "ADDRESS": {
+      "type": "text"
+    },
+    "MOBILE": {
+      "type": "biginteger"
+    },
+    "ALTERNATIVEMOBILE": {
+      "type": "biginteger"
+    },
+    "EMAILADDRESS": {
+      "type": "email"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_aboutus_vaarahis",
+  "info": {
+    "displayName": "aboutusVaarahi"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "key": {
+      "type": "string"
+    },
+    "value": {
+      "type": "blocks"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}
